@@ -9,7 +9,7 @@ Sibi Chakkaravarthy
 </body>
 </html>
 
-2. Create a webpage and set its title to “Welcome to VIT-AP".
+2. Create a webpage and set its title to “Welcome to VIT-AP". Try this in your (domain) page
 
 <html>
 <head>
@@ -17,5 +17,12 @@ Sibi Chakkaravarthy
 </title>
 </head>
 <body>
+</body>
+</html>
+
+3. Create a webpage that prints your name in Sky blue to the screen
+<html>
+<body>
+<font color="aqua">John</font>
 </body>
 </html>

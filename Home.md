@@ -13,7 +13,7 @@ Sibi Chakkaravarthy
 
 <html>
 <head>
-<title>This is a webpage
+<title>Welcome to VIT-AP
 </title>
 </head>
 <body>
